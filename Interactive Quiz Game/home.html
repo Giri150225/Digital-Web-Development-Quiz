@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💻 Digital Web Development Quiz</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+  
+    <div class="container">
+
+        <!-- Welcome Screen -->
+        <div id="welcome-screen" class="card">
+            <div class="theme-switcher">
+              <button onclick="changeTheme('midnight')" title="Midnight"></button>
+              <button onclick="changeTheme('purple')" title="Purple"></button>
+              <button onclick="changeTheme('ocean')" title="Ocean"></button>
+              <button onclick="changeTheme('emerald')" title="Emerald"></button>
+              <button onclick="changeTheme('sunset')" title="Sunset"></button>
+            </div>
+            <h1 class="logo-title">💻 Digital Web Development Quiz</h1>
+
+            <p class="subtitle">
+                Test your HTML, CSS & JavaScript knowledge.
+            </p>
+
+            <input type="text"
+                id="username"
+                placeholder="Enter your name">
+
+            <button id="start-btn">
+                Start Quiz
+            </button>
+
+            <div class="high-score">
+                Highest Score:
+                <span id="high-score">0</span>
+            </div>
+
+        </div>
+
+        <!-- Quiz Screen -->
+
+        <div id="quiz-screen" class="card hidden">
+
+            <div class="top-bar">
+
+                <div class="question-number">
+                    Question
+                    <span id="current-question">1</span> /
+                    <span id="total-question">20</span>
+                </div>
+
+                <div class="timer">
+                    ⏳
+                    <span id="time">25</span>s
+                </div>
+
+            </div>
+
+            <!-- Progress -->
+
+            <div class="progress">
+
+                <div id="progress-bar"></div>
+
+            </div>
+
+            <!-- Question -->
+
+            <h2 id="question">
+
+                Question appears here
+
+            </h2>
+
+            <!-- Options -->
+
+            <div id="answer-buttons" class="btn-grid">
+
+                <!-- Buttons added by JS -->
+
+            </div>
+
+            <button id="next-btn" class="next hidden">
+                Next Question →
+            </button>
+
+        </div>
+
+        <div class="footer">
+    © 2026 Digital Web Development Quiz
+    <br>
+    <span>Designed & Developed by L Giridharan</span>
+</div>
+
+        <!-- Result Screen -->
+
+        <div id="result-screen" class="card hidden">
+
+            <h1>🎉 Quiz Completed!</h1>
+
+            <h2 id="player-name"></h2>
+
+            <div class="score-box">
+
+                <h3>Your Score</h3>
+
+                <h1>
+                    <span id="score"></span>
+                    /
+                    <span id="max-score"></span>
+                </h1>
+
+            </div>
+
+            <p id="message"></p>
+
+            <button id="restart-btn">
+                Play Again
+            </button>
+
+        </div>
+
+    </div>
+      <div class="action-buttons">
+      <button id="quit-btn">Quit Quiz</button>
+    </div>
+
+    <!-- Confetti Canvas -->
+
+    <canvas id="confetti-canvas"></canvas>
+
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+   <link rel="icon" type="image/png" href="images/logo.png.png">
+
+</body>
+
+</html>
